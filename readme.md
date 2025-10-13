@@ -10,6 +10,11 @@ Every single person that works with Active Directory has their own environment c
 - This script WILL implement some bad configurations
 - This script IS NOT super efficience and can be slow
 - This script WILL require internet access unless you specify the offline users file (sample-data folder)
+- This does work in multi forest environments, but you have to run it in each domain, which is perfect for domain object population.
+
+## Note
+
+Whilst the script does allow implementation of misconfigurations you can choose NOT to do this and just use the script to populate your environment with realistic looking data.
 
 ## Requirements
 
